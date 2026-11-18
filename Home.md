@@ -36,7 +36,7 @@ La documentazione completa è disponibile nella [Wiki del progetto](https://gith
 | Java 25 | Linguaggio di programmazione |
 | JavaFX 25 | Interfaccia grafica |
 | Gradle 9.8.2 | Automazione della build e gestione delle dipendenze |
-| JUnit 5 | Test automatici |
+| JUnit 6 | Test automatici |
 | XML / XSD | Struttura dei contenuti e validazione |
 | SAX / DOM / XPath | Lettura, salvataggio e interrogazione dei documenti XML |
 
