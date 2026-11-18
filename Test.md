@@ -1,6 +1,6 @@
 # Test
 
-Il progetto include una suite di test automatici basata su **JUnit 5**. I test si trovano in `src/test/java` e seguono la stessa struttura di package del codice applicativo, così da rendere semplice individuare i test associati a ciascun componente.
+Il progetto include una suite di test automatici basata su **JUnit 6**. I test si trovano in `src/test/java` e seguono la stessa struttura di package del codice applicativo, così da rendere semplice individuare i test associati a ciascun componente.
 
 La suite comprende **oltre 200 test** e può essere eseguita tramite Gradle:
 
