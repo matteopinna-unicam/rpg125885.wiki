@@ -1,0 +1,20 @@
+<html>
+<body>
+<!--StartFragment--><h1><span>Regole del gioco</span></h1><p><strong><span>Il Turno Rosso</span></strong><span> è un gioco di ruolo a turni ambientato in una centrale operativa d'emergenza durante una notte di allerta rossa, dalle 22:00 alle 06:00.</span></p><p><span>Il giocatore assume il ruolo del responsabile della centrale operativa e deve gestire le emergenze che si verificano durante la notte. Il suo compito consiste nel comporre una flotta di mezzi di soccorso, assegnare le unità alle chiamate e guidare gli interventi contro i diversi pericoli.</span></p><p><span>L'obiettivo è arrivare alle 06:00 risolvendo tutte le chiamate della fase finale, senza permettere all'Indice di Crisi della città di raggiungere 100.</span></p><div><hr></div><h2><span>1. Composizione della flotta</span></h2><p><span>All'inizio della partita il giocatore dispone di </span><strong><span>12 punti budget</span></strong><span> per comporre la propria flotta.</span></p><p><span>Le regole di composizione sono:</span></p><ul><li><p><span>È necessario selezionare almeno </span><strong><span>4 unità</span></strong><span>.</span></p></li><li><p><span>Ogni unità ha un costo in punti, determinato dal tipo di mezzo.</span></p></li><li><p><span>Per ogni unità si sceglie il tipo di mezzo, il nome del capo-equipaggio e il suo tratto caratteriale.</span></p></li><li><p><span>Il nominativo dell'unità viene assegnato automaticamente in base al tipo di mezzo (ad esempio, "Autoscala 1", "Autoscala 2").</span></p></li></ul><p><span>Durante la composizione, la schermata mostra le statistiche effettive di ciascun mezzo, evidenziando:</span></p><ul><li><p><span>In verde i valori incrementati dal tratto.</span></p></li><li><p><span>In rosso i valori ridotti dal tratto.</span></p></li></ul><p><span>La flotta iniziale dispone di:</span></p><ul><li><p><span>3 barrette energetiche;</span></p></li><li><p><span>2 kit di ripristino;</span></p></li><li><p><span>1 estintore.</span></p></li></ul><div><hr></div><h2><span>2. Statistiche delle unità</span></h2><p><span>Ogni unità dispone di sette statistiche che ne determinano le capacità operative.</span></p><p><span>Le statistiche effettive sono calcolate sommando i valori base del tipo di mezzo, la crescita acquisita con i livelli, i bonus del tratto caratteriale e quelli delle dotazioni equipaggiate.</span></p><p><strong><span>Formula generale:</span></strong></p><pre><code><span>Statistica effettiva =
+    statistica base del tipo
+    + crescita per livello × (livello − 1)
+    + bonus del tratto
+    + bonus delle dotazioni</span></code></pre>
+Statistica | Funzione
+-- | --
+Resistenza massima | Rappresenta la capacità di sopportazione dell'unità. A 0 l'unità è esausta.
+Risorse massime | Determina le risorse disponibili per utilizzare le manovre.
+Tecnica | Influenza l'efficacia degli interventi tecnici, principalmente quelli dei Vigili del Fuoco.
+Medicina | Influenza l'efficacia degli interventi sanitari e il recupero della Resistenza.
+Coordinamento | Influenza l'efficacia degli interventi di coordinamento e il recupero delle Risorse.
+Sangue freddo | Riduce lo stress subito durante gli interventi.
+Prontezza | Determina l'ordine di azione delle unità durante i turni (iniziativa).
+
+<h3><span>6.2 Benefici del passaggio di livello</span></h3><p><span>Quando un'unità sale di livello:</span></p><ul><li><p><span>Le statistiche aumentano secondo i valori di crescita previsti dal tipo di mezzo.</span></p></li><li><p><span>Resistenza e Risorse vengono ripristinate al massimo.</span></p></li><li><p><span>Al raggiungimento del </span><strong><span>livello 3</span></strong><span> vengono sbloccate le manovre avanzate.</span></p></li></ul><p><span>La progressione permette quindi di migliorare progressivamente le capacità operative della flotta durante la notte.</span></p><!--EndFragment-->
+</body>
+</html>
