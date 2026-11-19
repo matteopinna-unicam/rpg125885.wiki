@@ -21,10 +21,13 @@ La documentazione completa è disponibile nella [Wiki del progetto](https://gith
 | [Regole del gioco](https://github.com/matteopinna-unicam/rpg125885/wiki/Regole-del-gioco) | Svolgimento della notte, interventi a turni e formule degli effetti |
 | [Contenuti di gioco](https://github.com/matteopinna-unicam/rpg125885/wiki/Contenuti-di-gioco) | Mezzi, manovre, tratti, oggetti, pericoli e chiamate della notte |
 | [Architettura](https://github.com/matteopinna-unicam/rpg125885/wiki/Architettura) | Livelli, package, dipendenze e flusso di una partita |
+| [Classi e responsabilità](https://github.com/matteopinna-unicam/rpg125885/wiki/Classi-e-responsabilità) | Responsabilità di ogni classe, interfaccia, record ed enum |
+| [Diagrammi UML](https://github.com/matteopinna-unicam/rpg125885/wiki/Diagrammi-UML) | Gerarchie e collaborazioni principali in diagrammi delle classi |
 | [Scelte di progetto](https://github.com/matteopinna-unicam/rpg125885/wiki/Scelte-di-progetto) | Principi SOLID, design pattern e motivazioni progettuali |
 | [Estendere il gioco](https://github.com/matteopinna-unicam/rpg125885/wiki/Estendere-il-gioco) | Come aggiungere mezzi, pericoli, regole o una nuova interfaccia |
 | [Persistenza XML](https://github.com/matteopinna-unicam/rpg125885/wiki/Persistenza-XML) | Contenuti letti con SAX, salvataggi con DOM e XPath, validazione XSD |
 | [Test](https://github.com/matteopinna-unicam/rpg125885/wiki/Test) | Strategia di test, fixture e casualità controllata |
+| [Limiti noti](https://github.com/matteopinna-unicam/rpg125885/wiki/Limiti-noti) | Limiti attuali del progetto e possibili evoluzioni |
 | [Uso dell'AI](https://github.com/matteopinna-unicam/rpg125885/wiki/Uso-dell'AI) | Dichiarazione sull'utilizzo degli strumenti di intelligenza artificiale |
 
 ---
