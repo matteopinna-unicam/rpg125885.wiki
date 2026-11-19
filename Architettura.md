@@ -23,12 +23,22 @@ flowchart TD
     content --> model["model - entità del dominio"]
     engine --> model
     persistence --> model
+    ui -.-> engine
+    ui -.-> model
+    ui -.-> persistence
 ```
 
 Le dipendenze tra i package sono state verificate analizzando gli
 `import` del codice. In particolare, `model` non importa classi
 appartenenti ad altri package del progetto: costituisce quindi il
 livello più indipendente dell’architettura.
+
+Le frecce tratteggiate indicano che le view non chiamano direttamente il
+motore o la persistenza: usano soltanto i tipi che `GameService`
+restituisce o richiede, come `Intervention`, `BaseOption`, `Unit`,
+`SaveSlotInfo` e `PersistenceException`. Il package `app`, in quanto
+composition root, importa invece tutti gli altri package per costruire
+le implementazioni concrete.
 
 ## I package
 
@@ -44,7 +54,7 @@ oggetti, senza occuparsi della persistenza o dell’interfaccia grafica.
 | `model.hazard`   | `Hazard`, `HazardTemplate` (dati letti dall’XML), `InterventionType`                                                             |
 | `model.maneuver` | `Usable`, `Maneuver`, `AbstractManeuver`, manovre di intervento, recupero e riparo, `TargetScope` e `Targets`                    |
 | `model.item`     | `Item`, `Gear` (dotazioni), `Supply` con `ToolSupply` e `RecoverySupply`, `Inventory`                                            |
-| `model.combat`   | Contratti `EffectCalculator` ed `EffectApplier`, eventi `InterventionEvent` (interfaccia sealed) e `InterventionListener`        |
+| `model.combat`   | Contratto `EffectCalculator`, classe di utilità `EffectApplier`, eventi `InterventionEvent` (interfaccia sealed) e `InterventionListener` |
 | `model.shift`    | `Shift`, `Phase`, `Scenario`, `Requirements`, `Decision`, `Reward`, `CrisisIndex`, `GameState`, `ShiftReport`                    |
 
 Un elemento centrale del modello è `Combatant`, la classe astratta
@@ -109,7 +119,7 @@ dell’applicazione.
   - `XmlSchemaValidator`, che utilizza XSD per la validazione dei
     documenti.
 
-Per ulteriori dettagli si rimanda alla pagina **Persistenza XML**.
+Per ulteriori dettagli si rimanda alla pagina [Persistenza XML](Persistenza-XML).
 
 ### `service` — La facciata applicativa
 
