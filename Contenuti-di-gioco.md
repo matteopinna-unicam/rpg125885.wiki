@@ -7,7 +7,7 @@ Il progetto distingue tra componenti comportamentali e dati di gioco:
 - **Mezzi e manovre:** implementati tramite classi Java nel package `model.fleet`, poiché ogni tipo di mezzo possiede caratteristiche e comportamenti specifici.
 - **Tratti, oggetti, pericoli e chiamate:** definiti attraverso file XML nella directory `src/main/resources/content/`.
 
-Questa separazione permette di modificare e ampliare buona parte dei contenuti di gioco senza dover ricompilare il codice sorgente. Per maggiori informazioni si rimanda alla pagina [[Persistenza XML](https://github.com/matteopinna-unicam/rpg125885/wiki/Persistenza-XML)](Persistenza-XML).
+Questa separazione permette di modificare e ampliare buona parte dei contenuti di gioco senza dover ricompilare il codice sorgente. Per maggiori informazioni si rimanda alla pagina [Persistenza XML](Persistenza-XML).
 
 ---
 
@@ -36,7 +36,7 @@ L'**Elisoccorso** è un'unità speciale che non può essere acquistata durante l
 
 Viene ottenuto come premio della chiamata **Sottopasso allagato** e presenta alcune limitazioni:
 
-- Non acquisisce esperienza e non aumenta di livello.
+- Sale di livello come le altre unità, ma le sue statistiche non crescono (crescita nulla) e non ha manovre avanzate.
 - Può essere impiegato una sola volta durante la notte.
 - Dispone di manovre specifiche, differenti da quelle degli altri mezzi.
 
@@ -234,4 +234,4 @@ Questa organizzazione separa i dati di gioco dalla logica applicativa, permetten
 
 I mezzi e le relative manovre rimangono invece implementati nel codice, nel package `model.fleet`, perché rappresentano componenti dotati di comportamenti specifici.
 
-Per approfondire il caricamento, la validazione e la gestione dei contenuti si rimanda alla pagina [[Persistenza XML](https://github.com/matteopinna-unicam/rpg125885/wiki/Persistenza-XML)](Persistenza-XML).
+Per approfondire il caricamento, la validazione e la gestione dei contenuti si rimanda alla pagina [Persistenza XML](Persistenza-XML).
