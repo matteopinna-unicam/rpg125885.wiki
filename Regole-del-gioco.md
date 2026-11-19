@@ -15,7 +15,7 @@ La flotta deve rispettare due vincoli:
 - deve essere composta da almeno **4 unità**;
 - il costo complessivo dei mezzi non può superare **12 punti**.
 
-Ogni unità dispone di un mezzo, di un capo-equipaggio e di un tratto caratteriale. Il tipo di mezzo determina le statistiche di base, il tipo principale di intervento e le manovre disponibili. Il nominativo dell'unità viene assegnato automaticamente in base al tipo di mezzo (ad esempio "Autoscala 1", "Autoscala 2").
+Ogni unità dispone di un mezzo, di un capo-equipaggio e di un tratto caratteriale. Il tipo di mezzo determina le statistiche di base, il tipo principale di intervento e le manovre disponibili. Il nominativo dell'unità viene assegnato automaticamente in base al tipo di mezzo (ad esempio "Autoscala 1", "Autoscala 2"). Viene usato il numero libero più basso: togliendo un’unità durante la composizione, il suo numero torna disponibile.
 
 ### 1.2 Inventario iniziale
 
@@ -174,7 +174,7 @@ I pericoli possono adottare tre comportamenti:
 | Comportamento | Descrizione |
 | --- | --- |
 | **Costante (`steady`)** | Infligge stress all'unità con meno Resistenza |
-| **In crescita (`escalating`)** | Se nessuna unità lo ha affrontato nel round precedente, si aggrava: gravità attuale e gravità massima aumentano del suo valore di aggravamento. Altrimenti infligge stress a un'unità casuale. Nel primo round, non essendoci un round precedente, si aggrava sempre |
+| **In crescita (`escalating`)** | Se nessuna unità lo ha affrontato dall’inizio del round precedente, si aggrava: gravità attuale e gravità massima aumentano del suo valore di aggravamento. Altrimenti infligge stress a un’unità casuale. Conta anche il round in corso: se agisce dopo un’unità che lo ha già affrontato, infligge stress invece di aggravarsi. |
 | **Diffuso (`spreading`)** | Infligge stress a tutte le unità contemporaneamente; l'effetto applicato a ciascuna unità è pari al 60% dello stress previsto |
 
 Il comportamento determina quindi come il pericolo reagisce durante il proprio turno e influenza la priorità con cui conviene affrontarlo.
