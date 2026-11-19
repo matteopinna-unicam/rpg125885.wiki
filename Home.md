@@ -1,6 +1,6 @@
 # Il Turno Rosso
 
-**Il Turno Rosso** è un gioco di ruolo a turni ambientato nella centrale operativa del 112 durante una notte di allerta rossa. È scritto in Java 25, utilizza JavaFX per l'interfaccia grafica, Gradle per la build e JUnit 5 per i test automatici.
+**Il Turno Rosso** è un gioco di ruolo a turni ambientato nella centrale operativa del 112 durante una notte di allerta rossa. È scritto in Java 25, utilizza JavaFX per l'interfaccia grafica, Gradle per la build e JUnit 6 per i test automatici.
 
 Il giocatore compone una flotta di mezzi di soccorso (Vigili del Fuoco, 118 e Polizia), sceglie quali unità assegnare a ogni chiamata e guida gli interventi a turni contro i pericoli. L'obiettivo è arrivare alle 06:00 senza che l'Indice di Crisi della città raggiunga 100.
 
