@@ -48,11 +48,12 @@ Le proposte generate dagli strumenti AI non sono state considerate automaticamen
 ### Implementazione e sviluppo software
 
 Ho curato direttamente lo sviluppo e l'integrazione delle componenti
-del software, occupandomi in particolare di:
+del software, comprese quelle di cui l'AI ha generato una prima
+versione, occupandomi in particolare di:
 
-- realizzazione e organizzazione delle classi Java;
+- organizzazione delle classi Java e revisione di ogni classe prima di inserirla nel progetto;
 
-- implementazione delle logiche di gioco e delle regole applicative;
+- definizione delle logiche di gioco e delle regole applicative, e verifica della loro implementazione;
 
 - integrazione tra modello, servizi, persistenza e interfaccia grafica;
 
