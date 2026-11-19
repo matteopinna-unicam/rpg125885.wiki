@@ -142,7 +142,7 @@ Per la visione d'insieme dei livelli si veda [Architettura](Architettura); per l
 | --- | --- | --- |
 | interfaccia | `HazardBehavior` | Strategia con cui un pericolo sceglie la sua azione |
 | classe | `SteadyBehavior` | Stress all'unità con meno Resistenza |
-| classe | `EscalatingBehavior` | Si aggrava se non è stato affrontato nel round precedente, altrimenti stress a un'unità casuale |
+| classe | `EscalatingBehavior` | Si aggrava se nessuno l’ha affrontato dall’inizio del round precedente, altrimenti stress a un’unità casuale |
 | classe | `SpreadingBehavior` | Stress ridotto a tutte le unità |
 | classe | `BehaviorRegistry` | Registro dei comportamenti per id; rifiuta i duplicati |
 
