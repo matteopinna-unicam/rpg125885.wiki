@@ -147,7 +147,7 @@ Le date fanno riferimento ai periodi di sviluppo documentati nella cronologia Gi
 | 05/11/2026                   | Claude      | Composizione della flotta, valutazione dei requisiti, `ScenarioFactory`, `ShiftDirector`, `GameService`, schemi XSD e persistenza XML tramite SAX, DOM e XPath. | Supporto allo sviluppo dei servizi applicativi, alla gestione dei contenuti e alla persistenza.      |
 | 11–16/11/2026                | Claude      | Implementazione dell'interfaccia JavaFX, composizione della flotta, sala operativa, interventi, base e rapporto finale.                                         | Supporto allo sviluppo e alla revisione dei componenti grafici e dei relativi flussi applicativi.    |
 | 18/11/2026                   | Claude Code | Refactoring dell'interfaccia, caricamento dei contenuti fuori dal thread grafico, separazione di componenti dalle view e test della composition root.           | Supporto alla riorganizzazione del codice e al miglioramento della separazione delle responsabilità. |
-
+| 19/11/2026 | Claude Code | Revisione del codice, correzione di tre bug (intervento con unità già esauste, nominativi duplicati dei rinforzi, pericoli escalating che non infliggevano stress) e taratura dello stress tramite simulazione. | Supporto all'analisi, alla correzione e alla verifica; i valori di bilanciamento sono stati scelti dall'autore. |
 
 Il registro costituisce una sintesi delle principali attività e non una trascrizione integrale delle conversazioni.
 
