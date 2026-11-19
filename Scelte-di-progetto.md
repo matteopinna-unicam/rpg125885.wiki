@@ -85,7 +85,7 @@ Nel progetto sono stati utilizzati diversi design pattern per risolvere problemi
 | **Builder** | `FleetBuilder` | Gestisce la composizione progressiva della flotta, verificando il budget e il numero minimo di unità. |
 | **Factory** | `ScenarioFactory`; `DoubleFunction<EffectCalculator>` fornita da `AppContext` | Centralizza la creazione degli interventi e dei calcolatori, che dipendono anche dall'efficacia della singola chiamata. |
 | **Registry** | `VehicleTypeRegistry`, `BehaviorRegistry`, `ManeuverCatalog` | Associa gli identificativi ai componenti disponibili e centralizza la registrazione, rifiutando gli identificativi duplicati. |
-| **Facade** | `GameService` | Fornisce alla UI un unico punto d'accesso alle operazioni applicative. |
+| **Facade** | `GameService` | Fornisce alla UI un unico punto d'accesso alle operazioni applicative. Durante un intervento la UI gioca i turni direttamente sull'`Intervention` restituito da `GameService`. |
 | **Repository** | `GameRepository` e `XmlGameRepository` | Separa le operazioni di persistenza dal formato concreto utilizzato per i salvataggi. |
 | **Composition Root** | `AppContext` | Centralizza la creazione degli oggetti e il collegamento delle dipendenze. |
 
