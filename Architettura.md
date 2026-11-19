@@ -33,10 +33,16 @@ Le dipendenze tra i package sono state verificate analizzando gli
 appartenenti ad altri package del progetto: costituisce quindi il
 livello più indipendente dell’architettura.
 
-Le frecce tratteggiate indicano che le view non chiamano direttamente il
-motore o la persistenza: usano soltanto i tipi che `GameService`
+Le frecce tratteggiate indicano che le view non creano né configurano il
+motore o la persistenza: lavorano sui tipi che `GameService`
 restituisce o richiede, come `Intervention`, `BaseOption`, `Unit`,
-`SaveSlotInfo` e `PersistenceException`. Il package `app`, in quanto
+`SaveSlotInfo` e `PersistenceException`. L'unica eccezione è il turno di
+un'unità: `GameService` restituisce l'`Intervention` già pronto e
+`InterventionView` gli passa l'azione scelta dal giocatore, creando il
+comando corrispondente (`InterveneAction`, `ManeuverAction`,
+`SupplyAction` o `TakeCoverAction`, con il bersaglio in `TargetChoice`).
+La view decide quale azione eseguire, mentre il motore la valida e ne
+calcola gli effetti (pattern Command). Il package `app`, in quanto
 composition root, importa invece tutti gli altri package per costruire
 le implementazioni concrete.
 
