@@ -137,20 +137,20 @@ I pericoli rappresentano le situazioni critiche che le unità devono affrontare 
 
 Ogni pericolo possiede una gravità iniziale, un comportamento e alcune caratteristiche aggiuntive che ne determinano la difficoltà.
 
-| Pericolo | Gravità iniziale | Comportamento | In quota |
-|---|---:|---|---|
-| Fuga di gas | 60 | In crescita | No |
-| Incendio in appartamento al 4° piano | 80 | In crescita | Sì |
-| Arresto cardiaco | 45 | Costante | No |
-| Veicolo incidentato | 70 | Costante | No |
-| Allagamento | 90 | In crescita | No |
-| Persone isolate sul tetto | 60 | Costante | Sì |
-| Folla in panico | 80 | Diffuso | No |
-| Viabilità bloccata | 55 | In crescita | No |
-| Albero sulla carreggiata | 50 | Costante | No |
-| Generatore in avaria | 150 | In crescita | No |
-| Reparto da evacuare | 130 | Diffuso | Sì |
-| Pazienti critici | 120 | Costante | No |
+| Pericolo | Gravità iniziale | Comportamento | In quota | Stress |
+|---|---:|---|---|---|
+| Fuga di gas | 60 | In crescita | No | 14 |
+| Incendio in appartamento al 4° piano | 80 | In crescita | Sì | 19 |
+| Arresto cardiaco | 45 | Costante | No | 21 |
+| Veicolo incidentato | 70 | Costante | No | 16 |
+| Allagamento | 90 | In crescita | No | 12 |
+| Persone isolate sul tetto | 60 | Costante | Sì | 14 |
+| Folla in panico | 80 | Diffuso | No | 18 |
+| Viabilità bloccata | 55 | In crescita | No | 11 |
+| Albero sulla carreggiata | 50 | Costante | No | 11 |
+| Generatore in avaria | 150 | In crescita | No | 21 |
+| Reparto da evacuare | 130 | Diffuso | Sì | 19 |
+| Pazienti critici | 120 | Costante | No | 25 |
 
 ### 4.1 Comportamenti
 
@@ -159,7 +159,7 @@ I pericoli possono adottare tre comportamenti differenti:
 | Comportamento | Descrizione |
 |---|---|
 | **Costante (`steady`)** | Infligge stress all'unità con meno Resistenza. |
-| **In crescita (`escalating`)** | Se non viene affrontato nel round precedente, aumenta la propria gravità. Altrimenti infligge stress a un'unità casuale. |
+| **In crescita (`escalating`)** | Se nessuno lo ha affrontato dall’inizio del round precedente, aumenta la propria gravità. Altrimenti infligge stress a un’unità casuale. |
 | **Diffuso (`spreading`)** | Infligge stress a tutte le unità contemporaneamente. |
 
 ### 4.2 Altre caratteristiche
